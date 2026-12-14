@@ -1,0 +1,11 @@
+kind = "webhook"
+runtime = "ts"
+description = "Receives PagerDuty v3 webhook deliveries, verifies X-PagerDuty-Signature (HMAC-SHA256), emits pagerduty.<event_type> ADI events, and optionally launches an on-call triage agent."
+enabled = false
+code_file = "pagerduty-webhook.ts"
+
+[extra]
+webhook_secret_env = "PAGERDUTY_WEBHOOK_SECRET"
+agent = ""
+events = "incident.triggered,incident.escalated"
+emit_events = "true"
