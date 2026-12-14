@@ -1,0 +1,6 @@
+name = "PagerDuty"
+description = "PagerDuty's official remote MCP server — triage incidents, inspect services, check on-call schedules, and manage escalations."
+
+[transport]
+kind = "http"
+url = "https://mcp.pagerduty.com/mcp"
